@@ -3,7 +3,7 @@ import sys
 import re
 import ctypes
 from pathlib import Path
-
+from i18n import t
 from PyQt6.QtCore import Qt, QEvent, pyqtSignal
 from PyQt6.QtWidgets import (
     QApplication, QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
@@ -117,6 +117,14 @@ class FormulaEditorWidget(QWidget):
         self.canvas.mpl_connect("button_press_event", self._on_canvas_click)
         self._apply_canvas_height(74, emit_signal=False)
         self.refresh_preview()
+
+    def retranslate_ui(self, _lang: str = None) -> None:
+        if hasattr(self, "btn_reset"):
+            self.btn_reset.setText(t("editor.reset"))
+        if hasattr(self, "btn_vis"):
+            self.btn_vis.setText(t("editor.vis.on") if self.is_curve_visible else t("editor.vis.off"))
+        if hasattr(self, "btn_analysis"):
+            self.btn_analysis.setText(t("editor.analysis"))
 
     def desired_height(self) -> int:
         return self._desired_h

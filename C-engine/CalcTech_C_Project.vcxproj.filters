@@ -29,9 +29,6 @@
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="dllmain.c">
-      <Filter>소스 파일</Filter>
-    </ClCompile>
     <ClCompile Include="모듈1A.c">
       <Filter>소스 파일</Filter>
     </ClCompile>

@@ -199,7 +199,6 @@
     <ClInclude Include="pch.h" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="dllmain.c" />
     <ClCompile Include="모듈1A.c" />
     <ClCompile Include="모듈1B.c" />
     <ClCompile Include="모듈2.c" />

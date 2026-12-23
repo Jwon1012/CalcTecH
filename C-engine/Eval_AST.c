@@ -1,4 +1,4 @@
-﻿#include "CalcTech공용두꺼비집.h"
+﻿#include "C_alcTec.h"
 
 //모듈II: 모듈I에서 출력한 LaTeX 수식이 그리는 그래프를 수학적으로 접근할 수 있는 함수 만들기
 

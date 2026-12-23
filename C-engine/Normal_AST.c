@@ -1,4 +1,4 @@
-﻿#include "CalcTech공용두꺼비집.h"
+﻿#include "C_alcTec.h"
 //모듈1A: 일반 AST 생성 모듈
 #pragma region 예약어 & 은닉 함수 관리부
 typedef struct {

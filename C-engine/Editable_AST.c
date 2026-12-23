@@ -1,5 +1,5 @@
 ﻿//모듈1B: 편집 가능 AST 생성 모듈
-#include "CalcTech공용두꺼비집.h"
+#include "C_alcTec.h"
 #pragma region 은닉함수 선언부
 typedef struct {
     const char* keyword;   // 사용자가 입력하는 영문 스펠링

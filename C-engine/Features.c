@@ -1,4 +1,4 @@
-﻿#include "CalcTech공용두꺼비집.h"
+﻿#include "C_alcTec.h"
 
 #pragma region 은닉 함수 선언부
 static int compare_doubles(const void* a, const void* b);
